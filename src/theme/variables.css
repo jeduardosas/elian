@@ -1,0 +1,14 @@
+:root{
+  --colorPrincipal:#e6d3cf;
+  --colorTexto:#6f5e4d;
+  --colorFondo:#f8dbd9;
+  --colorSecundario:#b6717c;
+  --blanco:#ffffff;
+  --negro:#000000;
+  --colorSombra:#acacac;
+  
+  --fuentePrincipal:"Lora", serif;
+  --fuenteCursiva:"Great Vibes", cursive;
+  --fuenteSecundaria:"Cinzel", serif;
+  --fuenteTerciaria:"Playfair Display", serif;
+}
