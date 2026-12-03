@@ -2,7 +2,8 @@
   margin: 50px auto;
   width: 95%;
   padding: 10px;
-  background-color:var(--colorPrincipal);
+  background-color:var(--colorTexto);
+  color:var(--colorPrincipal);
 }
 .contador-titulo-contenedor{
   margin: 15px 0;
@@ -16,7 +17,6 @@
 .contador-titulo-contenedor h3{
   font-family:var(--fuenteSecundaria);
   font-size:40px;
-  color:var(--colorSecundario);
 }
 .contador-titulo-contenedor p{
   margin-top:-15px;

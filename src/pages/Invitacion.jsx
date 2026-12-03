@@ -80,7 +80,7 @@ const Invitacion = () => {
           textAlign:'center',
           border:'none',
           boxShadow:'10px 10px 10px #bdbdbd',
-          backgroundColor:'var(--colorPrincipal)',
+          backgroundColor:'var(--colorTexto)',
         }
       }}
       contentLabel="Confirmacion de Reproducción"
@@ -96,7 +96,7 @@ const Invitacion = () => {
           funcion:handlePlay,
           estilos:{
             colorFondo:'var(--colorSecundario)',
-            textColor:'var(--colorFondo)',
+            textColor:'var(--colorPrincipal)',
             forma:{
             arribaIzquierda:true,
             arribaDerecha:true,
@@ -116,12 +116,12 @@ const Invitacion = () => {
           <Reproductor song={song} />
           <Banner 
             ajustes={{
-                      imagen:'./img/conejita1.webp', 
+                      imagen:'./img/4.webp', 
                       anchoImagen:'100%', 
                       anchoContenedor:'100%', 
-                      clase:'banner-header', 
+                      clase:'banner-header difuminar-abajo', 
                       altoContenedor:'auto'}} />
-          <Banner ajustes={{imagen:'./img/oracion.webp', anchoImagen:'80%', anchoContenedor:'100%', clase:'banner-oracion'}} />
+          <Banner ajustes={{imagen:'./img/oracion.webp', anchoImagen:'100%', anchoContenedor:'100%', clase:'banner-oracion'}} />
           <AnimarElemento
             as={Card}
             ajustes={{variante:'papel', ancho:'80%',clase:'card-header'}}
@@ -132,13 +132,13 @@ const Invitacion = () => {
             duracion={1}
           >
             <Banner ajustes={{
-                      imagen:'./img/cruz.webp', 
+                      imagen:'./img/dino2.webp', 
                       anchoImagen:'100%', 
                       anchoContenedor:'100%', 
                       clase:'banner-monograma', 
                       altoContenedor:'auto'}} />
             <Banner ajustes={{imagen:'./img/nombre.webp', anchoImagen:'80%', anchoContenedor:'100%', clase:'banner-nombre'}} />
-            <h2 style={{marginTop:'20px', fontSize:'14px'}}>Acompañame a recibir la luz de Dios el día:</h2>
+            <h2 style={{marginTop:'20px', fontSize:'14px'}}>Acompáñame a recibir la luz de Dios el día:</h2>
             
             <div><Imagen ajustes={{imagen:'./img/fecha.webp', ancho:'80%'}} /></div>
           </AnimarElemento>
@@ -155,7 +155,7 @@ const Invitacion = () => {
             duracion={1}>
             {data.type === "boda" && (
               <>
-                <p>En compañia de nuestros padres</p>
+                <p>En compañía de nuestros padres</p>
                 <h2>{data.padresNovio.papa}</h2>
                 <h2>{data.padresNovio.mama}</h2>
                 <h2>{data.padresNovia.papa}</h2>
@@ -181,15 +181,16 @@ const Invitacion = () => {
                 <p>En compañia de mis padres</p>
                 <h2>{data.padres.papa}</h2>
                 <h2>{data.padres.mama}</h2>
-                <p>Y de mis madrinas</p>
+                <p>Y de mi madrina</p>
                 <h2>{data.padrinos.padrino}</h2>
                 <h2>{data.padrinos.madrina}</h2>
                 <h2>{data.padrinos.madrina2}</h2>
               </>
             )}
+            <Banner ajustes={{imagen:'./img/dino3.webp', anchoImagen:'60%', anchoContenedor:'100%', clase:'banner-dino3'}} />
           </AnimarElemento>
           
-          <Banner ajustes={{imagen:'./img/conejita3.webp', anchoImagen:'50%', anchoContenedor:'100%', clase:'banner-conejita'}} />
+          <Banner ajustes={{imagen:'./img/2.webp', anchoImagen:'100%', anchoContenedor:'100%', clase:'banner-conejita difuminar'}} />
 
           <AnimarElemento
             as={Card}
@@ -217,8 +218,8 @@ const Invitacion = () => {
                   { texto:'Cómo llegar',
                     link:`${data.religiosa.ubicacion}`, 
                     estilos:{
-                      colorFondo:'var(--colorSecundario)',
-                      textColor:'var(--colorFondo)',
+                      colorFondo:'var(--fondoBoton)',
+                      textColor:'var(--colorPrincipal)',
                       forma:{
                         
                         arribaIzquierda:true,
@@ -251,8 +252,8 @@ const Invitacion = () => {
                   { texto:'Cómo llegar',
                     link:`${data.recepcion.ubicacion}`, 
                     estilos:{
-                      colorFondo:'var(--colorSecundario)',
-                      textColor:'var(--colorFondo)',
+                      colorFondo:'var(--fondoBoton)',
+                      textColor:'var(--colorPrincipal)',
                       forma:{
                         
                         arribaIzquierda:true,
@@ -268,6 +269,13 @@ const Invitacion = () => {
             </div> {/* <------- */}
             
           </AnimarElemento>
+
+          <Banner 
+          ajustes={{
+            imagen:'./img/1.webp', 
+            anchoImagen:'100%', 
+            anchoContenedor:'100%', 
+            clase:'banner-nombre difuminar'}} />
           
           <Contador 
             titulo={'¡Prepárate!'}
@@ -283,19 +291,18 @@ const Invitacion = () => {
                 <TimeLine timeLine={data.timeLine} tituloImagen={true} titulo={'./img/itinerario.webp'} anchoImagen={'80%'} />
           </Card>
 
-          
+          <Banner ajustes={{imagen:'./img/dino1.webp', anchoImagen:'80%', anchoContenedor:'100%', clase:'banner-nombre'}} />
           
           <Detalles tituloImagen={true} titulo={'./img/detalles.webp'} anchoImagen={'80%'} detalles={data.detalles} />
 
-          <Banner ajustes={{imagen:'./img/conejita2.webp', anchoImagen:'60%', anchoContenedor:'100%', clase:'banner-salon'}} />
+          <Banner ajustes={{imagen:'./img/3.webp', anchoImagen:'100%', anchoContenedor:'100%', clase:'banner-salon difuminar'}} />
 
           <div className='lugares'>
             <p>Hemos reservado</p>
             <h2>{pases}</h2>
             <span>{txt1} en tu honor</span>
           </div>
-
-          <Galeria data={data.imagenes} />
+ 
 
           <Confirmacion data = {data} pases = {Number(pases)} />
 

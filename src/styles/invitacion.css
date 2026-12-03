@@ -46,13 +46,17 @@
 .card-papas h2{
   color:var(--colorTexto);
   text-align:center;
-  font-family: var(--fuenteTerciaria);
-  font-size: 16px;
+  font-family: var(--fuenteSecundaria);
+  font-weight: bold;
+  font-size: 20px;
 }
 
 /*ORACION*/
 .banner-oracion{
-  margin:0 0 100px 0;
+  margin:100px 0 100px 0;
+}
+.banner-dino3{
+  margin-top:50px;
 }
 
 /*UBICACIONES*/

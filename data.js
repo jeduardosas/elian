@@ -20,7 +20,7 @@ const datosComunes = {
     minutos:'00',
     lugar:'Salón & Eventos ElyOs',
     direccion:'Ninguno, 49',
-    direccionCol:'Heroes del Sur',
+    direccionCol:'Héroes del Sur',
     direccionCd:'Iguala de la independencia, Gro.',
     ubicacion:'https://maps.app.goo.gl/eVpiHXWEZDaMs2jp7'
   },
@@ -45,7 +45,7 @@ const datosComunes = {
       {
         id:1,
         time:' 12:00 Hrs.', 
-        name:'Ceremonia Religiosa',
+        name:'Bautizo',
         icon:'iglesia',
       },
 
@@ -71,24 +71,13 @@ const datosComunes = {
         id:5,
         time:'17:00 Hrs.',
         name:'Show de Payaso',
-        icon:'payaso'
+        icon:'candy'
       },
       
       {
         id:6,
         time:'18:00 Hrs.',
         name:"Piñata y Pastel",
-        icon:'musica',
-      },
-      {
-        id:7,
-        time:'18:00 Hrs.',
-        name:'Bolo',
-        icon:'cruz',
-      },{
-        id:2,
-        time:'19:00 Hrs.',
-        name:'Pastel',
         icon:'pastel',
       },
     ]
@@ -168,7 +157,7 @@ const tipoevento={
     nombre:'Elián',
     padres:{
       papa:'Daniel Cantú Santiago',
-      mama:'Nayeli Salgado Gozález'
+      mama:'Nayeli Salgado González'
     },
     padrinos:{
       

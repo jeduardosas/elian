@@ -1,8 +1,9 @@
 :root{
-  --colorPrincipal:#e6d3cf;
-  --colorTexto:#6f5e4d;
-  --colorFondo:#f8dbd9;
-  --colorSecundario:#b6717c;
+  --colorPrincipal:#ffffff;
+  --colorTexto:#739d27;
+  --colorFondo:#739d27;
+  --colorSecundario:#fe7926;
+  --fondoBoton:#43beeb;
   --blanco:#ffffff;
   --negro:#000000;
   --colorSombra:#acacac;

@@ -31,8 +31,8 @@ const Detalles = ({tituloImagen, anchoImagen, titulo, detalles})=>{
                       texto:abierto ? "Ver menos ↑" : "Ver más ↓", 
                       funcion:toggleDetalles,
                       estilos:{
-                        colorFondo:'var(--colorSecundario)',
-                        textColor:'var(--colorFondo)',
+                        colorFondo:'var(--fondoBoton)',
+                        textColor:'var(--colorPrincipal)',
                         forma:{
                           arribaDerecha:true,
                           arribaIzquierda:true,

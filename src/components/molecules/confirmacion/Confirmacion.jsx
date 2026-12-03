@@ -79,10 +79,10 @@ const Confirmacion = ({data, pases}) => {
                 <legend>Llena el formulario para confirmar asistencia</legend>
                 <div className="formulario-item">
                   <label>Tu nombre: </label>
-                  <input type="text" placeholder='Tu nombre aqui' onChange={(e)=>{setNombre(e.target.value)}} />
+                  <input type="text" placeholder='Tu nombre aquí' onChange={(e)=>{setNombre(e.target.value)}} />
                 </div>
                 <div className="formulario-item">
-                  <label>Elige el numero de personas que asitirán</label>
+                  <label>Elige el número de personas que asistirán</label>
                   <select onChange={(e)=>{setNumeroPersonas(e.target.value)}}>
                    {arrayPases.map((p,i)=>(
                     <option key={i} value={p}>{p}</option>
